@@ -15,7 +15,7 @@ export default function Footer() {
                             <li>Contact Us</li>
                             <li>About Us</li>
                             <li>Careers</li>
-                            <li>Verma Stories</li>
+                            <li>ShopEassy Stories</li>
                             <li>Press</li>
                             <li>Corporate Information</li>
                         </ul>
@@ -25,9 +25,9 @@ export default function Footer() {
                     <div>
                         <h3 className="text-gray-400 text-xs mb-5">GROUP COMPANIES</h3>
                         <ul className="space-y-2 text-sm font-semibold">
-                            <li>Verma Fashion</li>
-                            <li>Verma Electronics</li>
-                            <li>Verma Home</li>
+                            <li>ShopEassy Fashion</li>
+                            <li>ShopEassy Electronics</li>
+                            <li>ShopEassy Home</li>
                         </ul>
                     </div>
 
@@ -61,7 +61,7 @@ export default function Footer() {
                         <h3 className="text-gray-400 text-xs mb-5">Mail Us:</h3>
 
                         <p className="text-sm font-semibold leading-6">
-                            Verma Store Private Limited,
+                            ShopEassy Private Limited,
                             <br />
                             Customer Support Department,
                             <br />
@@ -87,7 +87,7 @@ export default function Footer() {
                         </h3>
 
                         <p className="text-sm font-semibold leading-6">
-                            Verma Store Private Limited,
+                            ShopEassy Private Limited,
                             <br />
                             Registered Office,
                             <br />
@@ -119,7 +119,7 @@ export default function Footer() {
                         </div>
 
                         <p className="text-sm text-gray-300">
-                            © 2026 Verma Store. All Rights Reserved.
+                            © 2026 ShopEassy. All Rights Reserved.
                         </p>
 
                         {/* Payment Methods */}
