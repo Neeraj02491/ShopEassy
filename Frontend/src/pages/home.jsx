@@ -37,11 +37,7 @@ export default function Home() {
         try {
             setLoading(true);
             setError(false);
-            await new Promise(resolve => setTimeout(resolve, 3000));
-
-
             const res = await api.get(`/products?search=${Search}&category=${Category}`);
-
             if (Search || Category) {
                 setProducts(res.data);
             } else {
